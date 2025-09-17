@@ -1,0 +1,46 @@
+  {
+    padding: 0%;
+    margin: 0%;
+  }
+  .container{
+    background-color: rgb(171, 171, 230);
+    .navbar{
+        display: flex;
+        justify-content: space-around;
+        /* border: 2px solid black; */
+        align-items: center;
+        .items{
+            list-style: none;
+            display: flex;
+            gap: 20px;
+            color: white;
+            align-items: center;
+            #log{
+                border: 1px solid red;
+                background-color: blue;
+                padding: 5px 10px;
+
+            }
+
+            l
+        }
+    }
+    .elements{
+        padding: 20px 0px 0px 285px;
+        
+        .nis{
+            .anu{
+                display: flex;
+                gap: 20px;
+                align-items: center;
+                #uu{
+                    border: 2px solid white;
+                    padding: 20px;
+                    background-color: white;
+                }
+            }
+
+
+        }
+    }
+  }
